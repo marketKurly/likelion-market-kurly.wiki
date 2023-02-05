@@ -1,6 +1,6 @@
-MarketKarly프로젝트의 wiki페이지에 오신걸 환영합니다 🤗
+MarketKarly프로젝트의 wiki페이지에 오신걸 환영합니다 🥰
 
-팀 그라운드 룰, 스프린트 과정의 기록을 남기는 공간입니다 :)
+팀 그라운드 룰, 스프린트 과정의 기록을 남기는 공간입니다
 
 ## Devfolio 프로젝트의 구성원
 | [문나래(munnarae)](https://github.com/munnarae) | [이정호(wjdgh4058)](https://github.com/wjdgh4058) | [홍자영(HJY0)](https://github.com/HJY0) | [정진이(luvdo0112)](https://github.com/luvdo0112) | [이현우(hyunwlee-dev)](https://github.com/hyunwlee-dev) |
